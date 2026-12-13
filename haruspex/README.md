@@ -45,7 +45,7 @@ The mod **fully overrides** four vanilla definitions:
 - `technophant` (pop job)
 
 Any other mod that edits the same definitions will conflict, and load order
-decides the winner. The job overrides are copied from Stellaris 4.6.0; after a
+decides the winner. The job overrides are copied from Stellaris 4.6.2; after a
 patch, compare them against `common/pop_jobs/13_machine_age_jobs.txt`.
 
 The mod's files are:

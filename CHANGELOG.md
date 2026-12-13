@@ -3,6 +3,15 @@
 All notable changes to the mods in this repository. Entries are grouped by
 date, newest first, and are derived from the commits on `main`.
 
+## 2026-12-13
+
+- Removed Ad Astra + Planetary Diversity - More Arcologies Patch, Combined
+  Civics and Combined Civics - Ad Astra Compatibility.
+- Checked the remaining five mods against Stellaris 4.6.2 (9281).
+- Restored vanilla research modifiers for Haruspex and Technophant jobs
+  and priest modifiers for Technophants.
+- Restored the optional overlord scope check for Imperial Civics' Noble Chateaus.
+
 ## 2026-11-26
 
 ### Imperial Civics
