@@ -297,7 +297,7 @@ holding_noble_vacation_homes = {
 	}
 
 	potential = {
-		owner.overlord = { OR = { has_valid_civic = civic_aristocratic_elite has_valid_civic = civic_imperial_technocracy } }
+		owner.overlord? = { OR = { has_valid_civic = civic_aristocratic_elite has_valid_civic = civic_imperial_technocracy } }
 	}
 
 	planet_modifier = {

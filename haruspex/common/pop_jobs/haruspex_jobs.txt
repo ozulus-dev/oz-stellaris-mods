@@ -88,6 +88,8 @@ haruspex = {
 		planet_jobs_worker_produces_mult = 0.02
 	}
 
+	inline_script = "jobs/research_tag_modifiers"
+
 	weight = {
 		weight = @specialist_job_weight
 		mult = value:scripted_modifier_job_weight_mult|MODIFIER|pop_job_amenities_mult|
@@ -157,6 +159,9 @@ technophant = {
 		planet_amenities_add = 500
 		mult = value:scripted_modifier_mult|MODIFIER|pop_job_amenities_mult|
 	}
+
+	inline_script = "jobs/research_tag_modifiers"
+	inline_script = "jobs/priest_modifiers"
 
 	weight = {
 		weight = @ruler_job_weight
